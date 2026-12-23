@@ -19,11 +19,11 @@ Three local decision systems whose answers are signed and can be verified in you
 
 [Live demo](https://komail6222-png.github.io/mizan/) · Python, MCP, conformal prediction, optimization
 
-### [AI Agent Team](https://github.com/komail6222-png/AI-Agent-Team-Course)
+### [AI Agent Team](https://github.com/komail6222-png/agent-team)
 
-A university project where I led a team of five. Three agents plan, build and test a small app from an idea. A person approves the plan before any code is written, and the generated Python runs in a locked-down container with no network.
+A university project where I led a team of five, and which I have continued since. Three agents plan, build and test a small app from an idea. A person approves the plan before any code is written, and the generated Python runs in a locked-down container with no network. I then tested it with 158 hidden tests and published what worked and what didn't.
 
-Python, FastAPI, LangGraph, MySQL, Docker
+[Case study and demo](https://komail6222-png.github.io/agent-team/) · Python, FastAPI, LangGraph, MySQL, Docker
 
 ## Contact
 
